@@ -167,14 +167,12 @@ pkgs_specific_to_ubuntu2404_noble=(
                        "linux-generic"
                        "xserver-xorg"
                        "xserver-xorg-video-all"
-                       "xserver-xorg-video-intel"
                        "xserver-xorg-video-qxl"
                        "xserver-xorg-video-mga"
                         # Packages which may assist users needing to do a GRUB repair (64-bit EFI)
                        "shim-signed"
-                       "grub-efi-amd64-signed"
-                       "grub-efi-amd64-bin"
-                       "grub-efi-ia32-bin"
+                       "grub-efi-arm64-signed"
+                       "grub-efi-arm64-bin"
                        # Dependency for Rescuezilla Image Explorer
                        "nbdkit"
                        # Replaces exfat-utils
